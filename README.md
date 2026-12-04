@@ -14,6 +14,7 @@ short_description: Redesign assessments with engineered GenAI use.
 
 - **GenAI-in-the-Loop Assessment Studio (app):** https://cynthialmcginnis.github.io/genai-in-the-loop-assessment-studio/
 - **Workshop landing page:** https://cynthialmcginnis.github.io/genai-in-the-loop-assessment-studio/workshop/
+- **Studio walkthrough presentation (30 minutes):** https://cynthialmcginnis.github.io/genai-in-the-loop-assessment-studio/workshop/Assessment_Studio_Short.html
 - **Workshop presentation:** https://cynthialmcginnis.github.io/genai-in-the-loop-assessment-studio/workshop/Beyond_AI_Detection_Workshop.html
 - **Workshop-in-a-Box PDF:** https://cynthialmcginnis.github.io/genai-in-the-loop-assessment-studio/workshop/materials/Beyond_AI_Detection_WIAB_Draft.pdf
 
